@@ -433,6 +433,49 @@
     ],
     "solvedProblems": [
       {
+        "key": "1201-B",
+        "contestId": 1201,
+        "index": "B",
+        "name": "Zero Array",
+        "rating": 1500,
+        "tags": [
+          "greedy",
+          "math"
+        ],
+        "timestamp": 1795703275,
+        "date": "2026-11-26"
+      },
+      {
+        "key": "1328-B",
+        "contestId": 1328,
+        "index": "B",
+        "name": "K-th Beautiful String",
+        "rating": 1300,
+        "tags": [
+          "binary search",
+          "brute force",
+          "combinatorics",
+          "implementation",
+          "math"
+        ],
+        "timestamp": 1795703048,
+        "date": "2026-11-26"
+      },
+      {
+        "key": "1323-B",
+        "contestId": 1323,
+        "index": "B",
+        "name": "Count Subrectangles",
+        "rating": 1500,
+        "tags": [
+          "binary search",
+          "greedy",
+          "implementation"
+        ],
+        "timestamp": 1795700589,
+        "date": "2026-11-26"
+      },
+      {
         "key": "1325-C",
         "contestId": 1325,
         "index": "C",
@@ -8384,6 +8427,7 @@
       }
     ],
     "activity": {
+      "2026-11-26": 3,
       "2026-11-21": 1,
       "2026-11-15": 3,
       "2026-11-12": 2,
@@ -8677,10 +8721,10 @@
   },
   "github": {
     "handle": "Pratham21223",
-    "repos": 22,
-    "stars": 4,
-    "followers": 11,
-    "contributions": 213,
+    "repos": 24,
+    "stars": 2,
+    "followers": 10,
+    "contributions": 288,
     "activity": {
       "2026-02-04": 1,
       "2026-02-05": 7,
@@ -8694,8 +8738,6 @@
       "2026-02-22": 12,
       "2026-02-24": 2,
       "2026-02-25": 1,
-      "2026-02-28": 7,
-      "2026-03-01": 1,
       "2026-03-09": 1,
       "2026-03-11": 2,
       "2026-03-13": 1,
@@ -8741,6 +8783,12 @@
       "2026-11-18": 3,
       "2026-11-19": 1,
       "2026-11-20": 1,
+      "2026-11-22": 9,
+      "2026-11-23": 10,
+      "2026-11-24": 3,
+      "2026-11-28": 18,
+      "2026-11-29": 47,
+      "2026-11-30": 3,
       "2025-08-06": 3,
       "2025-08-07": 14,
       "2025-08-09": 1,
@@ -8776,10 +8824,10 @@
     ]
   },
   "static": {
-    "problemsSolved": 584,
+    "problemsSolved": 587,
     "hackathons": 6,
     "projects": 3,
     "cgpa": 9.04
   },
-  "updatedAt": "2026-11-22T23:44:56.946Z"
+  "updatedAt": "2026-11-30T00:38:01.018Z"
 }
