@@ -433,6 +433,145 @@
     ],
     "solvedProblems": [
       {
+        "key": "1101-C",
+        "contestId": 1101,
+        "index": "C",
+        "name": "Division and Union",
+        "rating": 1500,
+        "tags": [
+          "sortings"
+        ],
+        "timestamp": 1796534119,
+        "date": "2026-12-06"
+      },
+      {
+        "key": "2294-A",
+        "contestId": 2294,
+        "index": "A",
+        "name": "Domino String",
+        "rating": null,
+        "tags": [
+          "greedy"
+        ],
+        "timestamp": 1796489062,
+        "date": "2026-12-05"
+      },
+      {
+        "key": "2294-B",
+        "contestId": 2294,
+        "index": "B",
+        "name": "Koshary II",
+        "rating": null,
+        "tags": [
+          "constructive algorithms",
+          "math"
+        ],
+        "timestamp": 1796489043,
+        "date": "2026-12-05"
+      },
+      {
+        "key": "2294-C",
+        "contestId": 2294,
+        "index": "C",
+        "name": "Double Split Experiment",
+        "rating": null,
+        "tags": [
+          "brute force",
+          "data structures",
+          "dp",
+          "math"
+        ],
+        "timestamp": 1796489023,
+        "date": "2026-12-05"
+      },
+      {
+        "key": "2070-D",
+        "contestId": 2070,
+        "index": "D",
+        "name": "Tree Jumps",
+        "rating": 1600,
+        "tags": [
+          "dfs and similar",
+          "dp",
+          "trees"
+        ],
+        "timestamp": 1796364484,
+        "date": "2026-12-04"
+      },
+      {
+        "key": "1106-D",
+        "contestId": 1106,
+        "index": "D",
+        "name": "Lunar New Year and a Wander",
+        "rating": 1500,
+        "tags": [
+          "data structures",
+          "dfs and similar",
+          "graphs",
+          "greedy",
+          "shortest paths"
+        ],
+        "timestamp": 1796358768,
+        "date": "2026-12-04"
+      },
+      {
+        "key": "2070-C",
+        "contestId": 2070,
+        "index": "C",
+        "name": "Limited Repainting",
+        "rating": 1500,
+        "tags": [
+          "binary search",
+          "greedy"
+        ],
+        "timestamp": 1796272141,
+        "date": "2026-12-03"
+      },
+      {
+        "key": "1133-D",
+        "contestId": 1133,
+        "index": "D",
+        "name": "Zero Quantity Maximization",
+        "rating": 1500,
+        "tags": [
+          "hashing",
+          "math",
+          "number theory"
+        ],
+        "timestamp": 1796270138,
+        "date": "2026-12-03"
+      },
+      {
+        "key": "2290-C",
+        "contestId": 2290,
+        "index": "C",
+        "name": "Books on a Shelf",
+        "rating": null,
+        "tags": [
+          "constructive algorithms",
+          "greedy",
+          "sortings"
+        ],
+        "timestamp": 1796217755,
+        "date": "2026-12-02"
+      },
+      {
+        "key": "1139-C",
+        "contestId": 1139,
+        "index": "C",
+        "name": "Edgy Trees",
+        "rating": 1500,
+        "tags": [
+          "dfs and similar",
+          "dsu",
+          "graphs",
+          "math",
+          "trees"
+        ],
+        "timestamp": 1796212384,
+        "date": "2026-12-02"
+      },
+      {
         "key": "1201-B",
         "contestId": 1201,
         "index": "B",
@@ -495,7 +634,7 @@
         "contestId": 2285,
         "index": "C",
         "name": "Max Substitution",
-        "rating": null,
+        "rating": 1400,
         "tags": [
           "combinatorics",
           "data structures",
@@ -511,7 +650,7 @@
         "contestId": 2285,
         "index": "B",
         "name": "Diverse String",
-        "rating": null,
+        "rating": 1100,
         "tags": [
           "combinatorics",
           "math",
@@ -525,7 +664,7 @@
         "contestId": 2285,
         "index": "A",
         "name": "Composite Permutation",
-        "rating": null,
+        "rating": 800,
         "tags": [
           "constructive algorithms",
           "math"
@@ -580,7 +719,7 @@
         "contestId": 2284,
         "index": "C2",
         "name": "Disgusting + GCD (Checker Version)",
-        "rating": null,
+        "rating": 1700,
         "tags": [
           "brute force",
           "dp",
@@ -597,7 +736,7 @@
         "contestId": 2280,
         "index": "B",
         "name": "Secret String Patterns",
-        "rating": null,
+        "rating": 1000,
         "tags": [
           "interactive"
         ],
@@ -609,7 +748,7 @@
         "contestId": 2280,
         "index": "A",
         "name": "Are They the Same?",
-        "rating": null,
+        "rating": 1000,
         "tags": [
           "brute force",
           "implementation"
@@ -622,7 +761,7 @@
         "contestId": 2284,
         "index": "C1",
         "name": "Disgusting + GCD (Constructive Version)",
-        "rating": null,
+        "rating": 1300,
         "tags": [
           "constructive algorithms",
           "dp",
@@ -639,7 +778,7 @@
         "contestId": 2284,
         "index": "B",
         "name": "Introduction to the Niche Internet",
-        "rating": null,
+        "rating": 1100,
         "tags": [
           "constructive algorithms",
           "greedy",
@@ -653,7 +792,7 @@
         "contestId": 2284,
         "index": "A2",
         "name": "15K4JR3B (Hard Version)",
-        "rating": null,
+        "rating": 800,
         "tags": [
           "greedy",
           "math",
@@ -667,7 +806,7 @@
         "contestId": 2284,
         "index": "A1",
         "name": "15K4JR3B (Easy Version)",
-        "rating": null,
+        "rating": 800,
         "tags": [
           "greedy",
           "math",
@@ -694,7 +833,7 @@
         "contestId": 2283,
         "index": "C",
         "name": "Big XOR",
-        "rating": null,
+        "rating": 1300,
         "tags": [
           "bitmasks",
           "constructive algorithms"
@@ -707,7 +846,7 @@
         "contestId": 2283,
         "index": "B",
         "name": "Rhythmic String",
-        "rating": null,
+        "rating": 800,
         "tags": [
           "brute force",
           "number theory"
@@ -720,7 +859,7 @@
         "contestId": 2283,
         "index": "A",
         "name": "Numbers on the Board",
-        "rating": null,
+        "rating": 800,
         "tags": [
           "greedy",
           "math",
@@ -762,7 +901,7 @@
         "contestId": 2278,
         "index": "E",
         "name": "Swap and Negate",
-        "rating": null,
+        "rating": 1400,
         "tags": [
           "constructive algorithms",
           "greedy"
@@ -775,7 +914,7 @@
         "contestId": 2278,
         "index": "A",
         "name": "Fraction and Six",
-        "rating": null,
+        "rating": 800,
         "tags": [
           "implementation",
           "sortings",
@@ -789,7 +928,7 @@
         "contestId": 2278,
         "index": "D",
         "name": "Lock and Unlock",
-        "rating": null,
+        "rating": 1200,
         "tags": [
           "greedy"
         ],
@@ -801,7 +940,7 @@
         "contestId": 2278,
         "index": "C",
         "name": "Math and Physics",
-        "rating": null,
+        "rating": 1000,
         "tags": [
           "greedy"
         ],
@@ -813,7 +952,7 @@
         "contestId": 2278,
         "index": "B",
         "name": "Stakes and Shapes",
-        "rating": null,
+        "rating": 800,
         "tags": [
           "constructive algorithms",
           "greedy"
@@ -826,7 +965,7 @@
         "contestId": 2272,
         "index": "D",
         "name": "Connecting the Conflicts",
-        "rating": null,
+        "rating": 1700,
         "tags": [
           "brute force",
           "constructive algorithms",
@@ -841,7 +980,7 @@
         "contestId": 2272,
         "index": "C",
         "name": "Yet Another Black Cell Problem",
-        "rating": null,
+        "rating": 1300,
         "tags": [
           "binary search",
           "constructive algorithms",
@@ -856,7 +995,7 @@
         "contestId": 2272,
         "index": "B",
         "name": "Frogs Jump",
-        "rating": null,
+        "rating": 1000,
         "tags": [
           "constructive algorithms",
           "greedy"
@@ -869,7 +1008,7 @@
         "contestId": 2272,
         "index": "A",
         "name": "Maximize One MEX",
-        "rating": null,
+        "rating": 800,
         "tags": [
           "brute force",
           "constructive algorithms",
@@ -8427,6 +8566,11 @@
       }
     ],
     "activity": {
+      "2026-12-06": 1,
+      "2026-12-05": 3,
+      "2026-12-04": 2,
+      "2026-12-03": 2,
+      "2026-12-02": 2,
       "2026-11-26": 3,
       "2026-11-21": 1,
       "2026-11-15": 3,
@@ -8708,8 +8852,8 @@
   },
   "codechef": {
     "handle": "generous_hand",
-    "rating": 1491,
-    "maxRating": 1503,
+    "rating": 1504,
+    "maxRating": 1514,
     "stars": 2
   },
   "leetcode": {
@@ -8721,10 +8865,10 @@
   },
   "github": {
     "handle": "Pratham21223",
-    "repos": 24,
+    "repos": 23,
     "stars": 2,
     "followers": 10,
-    "contributions": 288,
+    "contributions": 312,
     "activity": {
       "2026-02-04": 1,
       "2026-02-05": 7,
@@ -8758,7 +8902,6 @@
       "2026-07-23": 2,
       "2026-08-16": 1,
       "2026-08-27": 14,
-      "2026-09-01": 3,
       "2026-09-02": 12,
       "2026-09-08": 2,
       "2026-09-12": 1,
@@ -8788,7 +8931,10 @@
       "2026-11-24": 3,
       "2026-11-28": 18,
       "2026-11-29": 47,
-      "2026-11-30": 3,
+      "2026-11-30": 6,
+      "2026-12-01": 6,
+      "2026-12-02": 16,
+      "2026-12-04": 3,
       "2025-08-06": 3,
       "2025-08-07": 14,
       "2025-08-09": 1,
@@ -8824,10 +8970,10 @@
     ]
   },
   "static": {
-    "problemsSolved": 587,
+    "problemsSolved": 597,
     "hackathons": 6,
     "projects": 3,
     "cgpa": 9.04
   },
-  "updatedAt": "2026-11-30T00:38:01.018Z"
+  "updatedAt": "2026-12-07T00:32:38.526Z"
 }
