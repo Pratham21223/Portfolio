@@ -433,6 +433,153 @@
     ],
     "solvedProblems": [
       {
+        "key": "1781-C",
+        "contestId": 1781,
+        "index": "C",
+        "name": "Equal Frequencies",
+        "rating": 1600,
+        "tags": [
+          "brute force",
+          "constructive algorithms",
+          "greedy",
+          "implementation",
+          "sortings",
+          "strings"
+        ],
+        "timestamp": 1797174920,
+        "date": "2026-12-13"
+      },
+      {
+        "key": "276-C",
+        "contestId": 276,
+        "index": "C",
+        "name": "Little Girl and Maximum Sum",
+        "rating": 1500,
+        "tags": [
+          "data structures",
+          "greedy",
+          "implementation",
+          "sortings"
+        ],
+        "timestamp": 1797167019,
+        "date": "2026-12-13"
+      },
+      {
+        "key": "845-C",
+        "contestId": 845,
+        "index": "C",
+        "name": "Two TVs",
+        "rating": 1500,
+        "tags": [
+          "data structures",
+          "greedy",
+          "sortings"
+        ],
+        "timestamp": 1797058614,
+        "date": "2026-12-12"
+      },
+      {
+        "key": "2295-A",
+        "contestId": 2295,
+        "index": "A",
+        "name": "Keys and Lockers",
+        "rating": null,
+        "tags": [
+          "implementation",
+          "math"
+        ],
+        "timestamp": 1797013490,
+        "date": "2026-12-11"
+      },
+      {
+        "key": "891-A",
+        "contestId": 891,
+        "index": "A",
+        "name": "Pride",
+        "rating": 1500,
+        "tags": [
+          "brute force",
+          "dp",
+          "greedy",
+          "math",
+          "number theory"
+        ],
+        "timestamp": 1796921484,
+        "date": "2026-12-10"
+      },
+      {
+        "key": "2292-C",
+        "contestId": 2292,
+        "index": "C",
+        "name": "Finding Shapes in the Clouds",
+        "rating": null,
+        "tags": [
+          "constructive algorithms",
+          "greedy",
+          "strings"
+        ],
+        "timestamp": 1796834871,
+        "date": "2026-12-09"
+      },
+      {
+        "key": "960-B",
+        "contestId": 960,
+        "index": "B",
+        "name": "Minimize the error",
+        "rating": 1500,
+        "tags": [
+          "data structures",
+          "greedy",
+          "sortings"
+        ],
+        "timestamp": 1796745613,
+        "date": "2026-12-08"
+      },
+      {
+        "key": "976-C",
+        "contestId": 976,
+        "index": "C",
+        "name": "Nested Segments",
+        "rating": 1500,
+        "tags": [
+          "greedy",
+          "implementation",
+          "sortings"
+        ],
+        "timestamp": 1796739166,
+        "date": "2026-12-08"
+      },
+      {
+        "key": "982-C",
+        "contestId": 982,
+        "index": "C",
+        "name": "Cut 'em all!",
+        "rating": 1500,
+        "tags": [
+          "dfs and similar",
+          "dp",
+          "graphs",
+          "greedy",
+          "trees"
+        ],
+        "timestamp": 1796620946,
+        "date": "2026-12-07"
+      },
+      {
+        "key": "1084-C",
+        "contestId": 1084,
+        "index": "C",
+        "name": "The Fair Nut and String",
+        "rating": 1500,
+        "tags": [
+          "combinatorics",
+          "dp",
+          "implementation"
+        ],
+        "timestamp": 1796617227,
+        "date": "2026-12-07"
+      },
+      {
         "key": "1101-C",
         "contestId": 1101,
         "index": "C",
@@ -478,7 +625,6 @@
         "tags": [
           "brute force",
           "data structures",
-          "dp",
           "math"
         ],
         "timestamp": 1796489023,
@@ -8566,6 +8712,13 @@
       }
     ],
     "activity": {
+      "2026-12-13": 2,
+      "2026-12-12": 1,
+      "2026-12-11": 1,
+      "2026-12-10": 1,
+      "2026-12-09": 1,
+      "2026-12-08": 2,
+      "2026-12-07": 2,
       "2026-12-06": 1,
       "2026-12-05": 3,
       "2026-12-04": 2,
@@ -8852,8 +9005,8 @@
   },
   "codechef": {
     "handle": "generous_hand",
-    "rating": 1504,
-    "maxRating": 1514,
+    "rating": 1527,
+    "maxRating": 1527,
     "stars": 2
   },
   "leetcode": {
@@ -8865,10 +9018,10 @@
   },
   "github": {
     "handle": "Pratham21223",
-    "repos": 23,
+    "repos": 24,
     "stars": 2,
     "followers": 10,
-    "contributions": 312,
+    "contributions": 345,
     "activity": {
       "2026-02-04": 1,
       "2026-02-05": 7,
@@ -8935,6 +9088,10 @@
       "2026-12-01": 6,
       "2026-12-02": 16,
       "2026-12-04": 3,
+      "2026-12-09": 4,
+      "2026-12-11": 4,
+      "2026-12-13": 21,
+      "2026-12-14": 4,
       "2025-08-06": 3,
       "2025-08-07": 14,
       "2025-08-09": 1,
@@ -8943,11 +9100,9 @@
       "2025-08-17": 3,
       "2025-09-10": 3,
       "2025-09-28": 6,
-      "2025-10-08": 3,
       "2025-10-12": 3,
       "2025-10-18": 2,
       "2025-10-26": 1,
-      "2025-10-30": 1,
       "2025-11-02": 9,
       "2025-11-04": 1,
       "2025-11-10": 3,
@@ -8970,10 +9125,10 @@
     ]
   },
   "static": {
-    "problemsSolved": 597,
+    "problemsSolved": 607,
     "hackathons": 6,
     "projects": 3,
     "cgpa": 9.04
   },
-  "updatedAt": "2026-12-07T00:32:38.526Z"
+  "updatedAt": "2026-12-14T08:10:41.055Z"
 }
